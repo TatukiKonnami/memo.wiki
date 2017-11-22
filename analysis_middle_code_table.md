@@ -3,4 +3,8 @@
 |:-:|:-:|:-:|
 | integer | i32 | 〇 |
 | double | double | 〇 |
+| pointer | <type> * | ○ |
+
+# 型情報クラス
+
 
