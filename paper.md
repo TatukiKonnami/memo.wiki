@@ -15,10 +15,6 @@ https://shizuoka.repo.nii.ac.jp/?action=pages_view_main&active_action=repository
 
 # この論文における教育目標
 
-
-
-https://library.naist.jp/mylimedio/dllimedio/showpdf2.cgi/DLPDFR012643_P1_48
-atodeyomu
 - 特定のプログラミング言語に依存した目標
   - ある言語における制御構造
   - ある言語におけるデータ構造
@@ -26,3 +22,9 @@ atodeyomu
 - プログラミング言語によらない目標
   - 一般的に利用されるデータ構造
   - 中小データ構造を用いた問題解決方法の学習
+
+
+
+
+https://library.naist.jp/mylimedio/dllimedio/showpdf2.cgi/DLPDFR012643_P1_48
+atodeyomu
