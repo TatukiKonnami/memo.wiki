@@ -19,4 +19,4 @@ Function PassはFunction周りの解析・最適化を行うPass
   Passの種類を返す
 - llvm::pass public function member
 
-
+## Function class
